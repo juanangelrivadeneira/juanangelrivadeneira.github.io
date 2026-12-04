@@ -14,6 +14,7 @@
 - También aparece como: Juan Ángel Riva de Neira, Juan Angel Rivadeneira.
 
 ## Guías
+- [Bloqueo y etiquetado (LOTO): guía de aislamiento de energías](https://juanangelrivadeneira.github.io/articulos/bloqueo-y-etiquetado-loto/): Guía de bloqueo y etiquetado (LOTO) en oil & gas y minería: pasos, energía cero, bloqueo grupal, errores comunes y qué exigen Argentina, México y Perú.
 - [Los 7 eslabones del profesional HSE: guía para liderar en seguridad](https://juanangelrivadeneira.github.io/articulos/7-eslabones-del-profesional-hse/): Ver, interpretar, elegir el momento, influir, ejecutar, convencer y sostener: el modelo para que la organización actúe sobre los riesgos que identificas.
 - [Permiso de trabajo: guía práctica para oil & gas y minería](https://juanangelrivadeneira.github.io/articulos/guia-sistema-permisos-de-trabajo/): Qué tareas deben requerir permiso, quién firma, cómo es el ciclo de vida completo y los errores que más se repiten. Una guía para diseñar un sistema que funcione en campo.
 
