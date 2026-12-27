@@ -1,12 +1,13 @@
 [
  {
   "id": "riesgo-tiene-memoria",
-  "estado": "pendiente",
+  "estado": "publicado",
   "tema": "Gestión HSSE",
   "titulo_sugerido": "Normalización del desvío: el riesgo tiene memoria",
   "busqueda_objetivo": "normalización del desvío en seguridad",
   "post_original": "Nunca vi a un accidente avisar que esta vez sí iba a ocurrir. Las veces anteriores también había salido bien. Ese permiso completado a las apuradas, ese paso del procedimiento omitido porque 'nunca pasa nada', esa reunión previa suspendida porque 'el trabajo es simple', ese desvío que todos vieron y nadie corrigió. Y el trabajo terminó sin incidentes. Aparece la frase más peligrosa: 'Viste, al final no pasó nada'. Esta vez. Los sistemas aprenden de aquello que toleran: cada desvío con buen resultado aumenta la tentación de repetirlo hasta que se vuelve la forma habitual de trabajar. Ahí ya no gestionamos el riesgo, administramos probabilidades. Un buen resultado no siempre valida una buena decisión; a veces solo confirma que tuvimos suerte. La excelencia aparece cuando dejamos de depender de la suerte y empezamos a depender del sistema. Las formas importan. El riesgo tiene memoria: puede no reclamar hoy ni mañana, pero nunca olvida los desvíos que una organización decide normalizar.",
-  "nota": "1.751 impresiones en LinkedIn. Se puede citar el concepto de normalización de la desviación (Diane Vaughan, caso Challenger) verificándolo."
+  "nota": "1.751 impresiones en LinkedIn. Se puede citar el concepto de normalización de la desviación (Diane Vaughan, caso Challenger) verificándolo.",
+  "slug": "normalizacion-del-desvio-en-seguridad"
  },
  {
   "id": "rediseñar-antes-de-digitalizar",
