@@ -20,6 +20,7 @@
 - [Permiso de trabajo: guía práctica para oil & gas y minería](https://juanangelrivadeneira.github.io/articulos/guia-sistema-permisos-de-trabajo/): Qué tareas deben requerir permiso, quién firma, cómo es el ciclo de vida completo y los errores que más se repiten. Una guía para diseñar un sistema que funcione en campo.
 
 ## Artículos
+- [Permiso de trabajo digital: rediseñar antes de digitalizar en Latinoamérica](https://juanangelrivadeneira.github.io/articulos/permiso-de-trabajo-digital-redisenar-antes-de-digitalizar/): Un permiso de trabajo digital no mejora la seguridad por sí solo. Cuatro preguntas para rediseñar el proceso antes de elegir el software en oil & gas y minería.
 - [Qué es el IPERC y cómo se hace: comparación en Latinoamérica](https://juanangelrivadeneira.github.io/articulos/que-es-el-iperc/): Qué es el IPERC, cómo se hace paso a paso y cómo se compara con la MIPER de Chile y la matriz de Colombia y Argentina en minería y oil & gas.
 - [Normalización del desvío en seguridad: el riesgo tiene memoria](https://juanangelrivadeneira.github.io/articulos/normalizacion-del-desvio-en-seguridad/): Qué es la normalización del desvío en seguridad, cómo se instala en oil & gas y minería, señales de campo y cinco prácticas para cortarla a tiempo.
 - [Qué es un análisis de trabajo seguro (ATS) y cómo hacerlo](https://juanangelrivadeneira.github.io/articulos/que-es-un-analisis-de-trabajo-seguro/): Qué es un análisis de trabajo seguro (ATS), cómo hacerlo paso a paso, en qué se diferencia del permiso de trabajo y qué exige la norma en Latinoamérica.

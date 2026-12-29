@@ -11,12 +11,13 @@
  },
  {
   "id": "rediseñar-antes-de-digitalizar",
-  "estado": "pendiente",
+  "estado": "publicado",
   "tema": "Gestión HSSE",
   "titulo_sugerido": "Permisos de trabajo digitales: rediseñar antes de digitalizar",
   "busqueda_objetivo": "permiso de trabajo digital",
   "post_original": "En un webinar sobre permisos de trabajo digitales con colegas de gran trayectoria, la mayoría de las preguntas eran sobre la tecnología: cómo llega el permiso al aprobador, qué pasa sin conectividad, cómo se firma. Creo que es la pregunta equivocada. Pasar un formulario de papel a una pantalla es solo digitalizar un documento. La transformación empieza al cuestionar el proceso: ¿todas las aprobaciones agregan valor? ¿toda la información que pedimos es necesaria? ¿qué controles pueden automatizarse? ¿qué deberían hacer las personas y qué el sistema? Si no rediseñamos el proceso, trasladamos la burocracia del papel a una pantalla. En HSE hablamos de eliminar el Safety Clutter; apliquemos el mismo criterio a la digitalización. No digitalizamos formularios. Diseñamos mejores decisiones.",
-  "nota": "Enlazar a /articulos/guia-sistema-permisos-de-trabajo/ y /articulos/permiso-de-trabajo-para-todo/. Post con más interacción relativa."
+  "nota": "Enlazar a /articulos/guia-sistema-permisos-de-trabajo/ y /articulos/permiso-de-trabajo-para-todo/. Post con más interacción relativa.",
+  "slug": "permiso-de-trabajo-digital-redisenar-antes-de-digitalizar"
  },
  {
   "id": "seguridad-compite-por-capital",
