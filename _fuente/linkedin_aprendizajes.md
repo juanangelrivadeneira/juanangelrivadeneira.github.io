@@ -36,3 +36,13 @@ Alcance LATAM (desde nov 2026):
 
 - Después de publicar y confirmar que el artículo responde, avisar a Bing (que alimenta a ChatGPT y Copilot) con IndexNow, pidiendo a un agente de lectura web que abra: https://www.bing.com/indexnow?url=<URL del artículo>&key=70df5f7991f5487bb800b5dfadda78a1 (HTTP 200 o 202 = aceptado). La clave está publicada en la raíz del sitio: no borrar el archivo 70df5f7991f5487bb800b5dfadda78a1.txt.
 - Cada artículo ya lleva una caja "Sobre el autor" generada por build.py; no hace falta repetir la biografía en el cuerpo, pero sí conviene anclar el texto en experiencia de campo propia (sin nombrar empresas).
+
+---
+
+# Eje estratégico: IA y tecnología (desde ene 2027)
+
+- Publicación semanal propia, los domingos, con tema exacto "IA y tecnología". Trata solo sobre inteligencia artificial y soluciones tecnológicas aplicadas a HSE y a cualquier otro proceso que se pueda mejorar u optimizar (operaciones, mantenimiento, logística, ambiente, documentación, gestión de contratistas, reportes a la dirección).
+- Reparto: los artículos cuyo tema central es IA o tecnología van los domingos. Martes (opinión) y viernes (búsquedas y guías) no eligen temas nuevos de IA; la excepción son los posts de backlog_linkedin.json, que siguen los martes.
+- Enfoque: primero el problema y el proceso, después la herramienta. Cada artículo dice qué resuelve, qué necesita para funcionar (datos, conectividad, gente), cuánto cuesta en esfuerzo, cómo medir el resultado, qué límites y riesgos tiene, y quién decide. La IA asiste; el criterio y la responsabilidad son de las personas.
+- Sin humo ni publicidad: no recomendar marcas ni repetir promesas de proveedores como hechos. Una cifra de un proveedor se atribuye como tal o no va.
+- Siempre que se trate de cámaras, wearables o datos de personas: privacidad, transparencia con los trabajadores y uso no punitivo.
